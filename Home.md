@@ -10,3 +10,4 @@ operate in a local neighbourhood.
 * [License]
 * [ChangeLog](/Khanattila/KNLMeansCL/blob/master/CHANGELOG)
 
+## Requirements
