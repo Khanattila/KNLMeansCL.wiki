@@ -12,7 +12,7 @@ operate in a local neighbourhood.
 
 ## Requirements
 
-- A compatible GPU or CPU.
+**KNLMeansCL** requires a compatible GPU or CPU.
 
 **Compatible GPU**
 - AMD HD 5800 Series GPU or greater (at least [Catalyst 11.12](http://support.amd.com)).
