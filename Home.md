@@ -8,5 +8,5 @@ operate in a local neighbourhood.
 * [Requirements] 
 * [Filter description]
 * [License]
-* [Changelog](/Khanattila/KNLMeansCL/blob/master/CHANGES.md)
+* [ChangeLog](/Khanattila/KNLMeansCL/blob/master/CHANGELOG)
 
