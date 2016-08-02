@@ -5,9 +5,8 @@ operate in a local neighbourhood.
 
 ## Table of contents
 
-* [Download](http://github.com/Khanattila/KNLMeansCL/releases)
 * [Requirements] 
 * [Filter description]
 * [License]
-* [Changelog]
+* [Changelog](/Khanattila/KNLMeansCL/blob/master/CHANGES.md)
 
