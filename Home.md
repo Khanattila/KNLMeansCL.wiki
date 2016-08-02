@@ -5,7 +5,7 @@ operate in a local neighbourhood.
 
 ## Table of contents
 
-* [Requirements](/Khanattila/KNLMeansCL/wiki#requirements) 
+* [Requirements](/Khanattila/KNLMeansCL/wiki/Requirements) 
 * [Filter description]
 * [License]
 * [ChangeLog](/Khanattila/KNLMeansCL/blob/master/CHANGELOG)
