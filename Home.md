@@ -1,14 +1,12 @@
-Authors:             Firesledge (aka Cretindesalpes)
+**KNLMeansCL** is an optimized OpenCL implementation of the Non-local means de-noising algorithm. The NLMeans filter, originally proposed by Buades et al., is a very popular filter for the removal of white Gaussian noise, due to
+its simplicity and excellent performance. The strength of this filter lies in exploiting the repetitive character of structures in images.
 
-Version:             0.7.6
+## Table of contents
 
-Download:            [http://github.com/Khanattila/KNLMeansCL/releases](http://github.com/Khanattila/KNLMeansCL/releases)
+* Author
+* Download
+* Requirements  
+* Filter description
+* [License]
+* [Changelog]
 
-Category: 	     Deep color tools
-
-Requirements:        Planar colorspace,
-                     Masktools 2 alpha 48 or later (tp7 version strongly recommended),
-                     RemoveGrain 1.0b “beta” or later (same here, use the tp7 version),
-                     AddGrainC 1.5.1 or later
-
-License: 	     WTFPL
