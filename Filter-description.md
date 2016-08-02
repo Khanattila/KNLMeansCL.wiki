@@ -9,7 +9,7 @@ _**int a [default: 2]**_
 Set the radius of the search window. a=0 uses 1 pixel, while a=1 uses 9 pixels and son on. Usually, larger it the better the result of the de-noising. Spatial size = (2 * a + 1)^2. Total search window size = temporal size * spatial size.
 
 _**int s [default: 4]**_  
-Set the radius of the similarity neighbourhood window. The impact on performance is low, therefore it depends on the nature of the noise. Similarity neighbourhood size = (2 * s + 1)^2.
+Set the radius of the similarity neighborhood window. The impact on performance is low, therefore it depends on the nature of the noise. Similarity neighbourhood size = (2 * s + 1)^2.
 	                      
 _**float h [default: 1.2]**_  
 Controls the strength of the filtering. Larger values will remove more noise.
