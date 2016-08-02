@@ -11,4 +11,4 @@
 
 Full [list](http://www.khronos.org/conformance/adopters/conformant-products#opencl) of all OpenCL conformant products maintained by the Khronos Group.
 
-If your device is not compatible with OpenCL 1.2, you can try this legacy version [0.6.11](/Khanattila/KNLMeansCL/releases/tag/v0.6.11).
+If your device is not compatible with OpenCL 1.2, you can try this legacy version [0.6.11](/Khanattila/KNLMeansCL/releases/tag/v0.6.11). Install [Visual C++ Redistributable Package for Visual Studio 2013](http://www.microsoft.com/en-US/download/details.aspx?id=40784).
