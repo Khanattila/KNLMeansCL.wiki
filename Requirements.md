@@ -9,6 +9,6 @@
 - AMD 15h (Bulldozer) Family CPU/APU (at least [AMD APP SDK v2.6](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk)).
 - Intel 1st (Nehalem) Core CPU (at least [OpenCL Runtime 13.1](http://software.intel.com/en-us/articles/opencl-drivers)).
 
-Full **[list](http://www.khronos.org/conformance/adopters/conformant-products#opencl)** of all OpenCL conformant products maintained by the Khronos Group.
+Full [list](http://www.khronos.org/conformance/adopters/conformant-products#opencl) of all OpenCL conformant products maintained by the Khronos Group.
 
 If your device is not compatible with OpenCL 1.2, you can try this legacy version [0.6.11](/Khanattila/KNLMeansCL/releases/tag/v0.6.11).
