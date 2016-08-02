@@ -1,3 +1,5 @@
+**KNLMeansCL** requires a compatible CPU or GPU.
+
 ### Compatible GPU
 - AMD HD 5800 Series GPU or greater (at least [Catalyst 11.12](http://support.amd.com)).
 - Intel HD Graphics 2500 or greater (at least [OpenCL Drivers 2013](http://software.intel.com/en-us/articles/opencl-drivers)).
