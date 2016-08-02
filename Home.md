@@ -6,6 +6,6 @@ operate in a local neighbourhood.
 ## Table of contents
 
 * [Requirements](/Khanattila/KNLMeansCL/wiki/Requirements) 
-* [Filter description]
+* [Filter description](Khanattila/KNLMeansCL/wiki/Filter-description)
 * [License](/Khanattila/KNLMeansCL/blob/master/LICENSE)
 * [ChangeLog](/Khanattila/KNLMeansCL/blob/master/CHANGELOG)
