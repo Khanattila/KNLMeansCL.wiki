@@ -1,0 +1,10 @@
+### Compatible GPU
+- AMD HD 5800 Series GPU or greater (at least [Catalyst 11.12](http://support.amd.com)).
+- Intel HD Graphics 2500 or greater (at least [OpenCL Drivers 2013](http://software.intel.com/en-us/articles/opencl-drivers)).
+- NVIDIA GeForce GT 640 or greater (at least [Video drivers 350.12 WHQL](http://www.nvidia.com/download/find.aspx)).
+
+### Compatible CPU
+- AMD 15h (Bulldozer) Family CPU/APU (at least [AMD APP SDK v2.6](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk)).
+- Intel 1st (Nehalem) Core CPU (at least [OpenCL Runtime 13.1](http://software.intel.com/en-us/articles/opencl-drivers)).
+
+### [Full list](http://www.khronos.org/conformance/adopters/conformant-products#opencl).
