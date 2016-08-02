@@ -1,5 +1,9 @@
-AviSynth:               KNLMeansCL (clip, int d (0), int a (2), int s (4), 
-                                float h (1.2), bool cmode(false),  int wmode (1), 
-                                float wref (1.0), string device_type ("auto"),
-                                int device_id (0), bool lsb_inout (false), 
-                                bool info (false))
+Authors:             Firesledge (aka Cretindesalpes)
+Version:             0.7.6
+Download:            [http://github.com/Khanattila/KNLMeansCL/releases](http://github.com/Khanattila/KNLMeansCL/releases)
+Category: 	     Deep color tools
+Requirements:        Planar colorspace,
+                     Masktools 2 alpha 48 or later (tp7 version strongly recommended),
+                     RemoveGrain 1.0b “beta” or later (same here, use the tp7 version),
+                     AddGrainC 1.5.1 or later
+License: 	     WTFPL
