@@ -5,10 +5,9 @@ operate in a local neighbourhood.
 
 ## Table of contents
 
-* Author
-* Download
-* Requirements  
-* Filter description
+* [Download](http://github.com/Khanattila/KNLMeansCL/releases)
+* [Requirements] 
+* [Filter description]
 * [License]
 * [Changelog]
 
