@@ -15,7 +15,7 @@ _**float h [default: 1.2]**_
 Controls the strength of the filtering. Larger values will remove more noise.
 	                
 _**bool cmode [default: false]**_  
-Use colour distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If colour space is RGB, cmode is always true.
+Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.
 	
 _**int wmode [default: 1]**_  
 0 := Cauchy weighting function has a very slow decay. It assigns larger weights to dissimilar blocks than the Leclerc robust function, which will eventually lead to over-smoothing.  
