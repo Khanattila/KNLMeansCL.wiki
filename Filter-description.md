@@ -1,4 +1,7 @@
 ## Parameters
+
+### Basic
+
 _**clip clip**_  
 Video source.
 
@@ -17,7 +20,7 @@ Controls the strength of the filtering. Larger values will remove more noise.
 _**bool cmode [default: false]**_  
 Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.
 	
-_**ADVANCED**_
+### Advanced
 
 _**int wmode [default: 1]**_  
 0 := Cauchy weighting function has a very slow decay. It assigns larger weights to dissimilar blocks than the Leclerc robust function, which will eventually lead to over-smoothing.  
@@ -29,6 +32,8 @@ Amount of original pixel to contribute to the filter output, relative to the wei
 
 _**clip rclip [default: not set]**_  
 Extra reference clip option to do weighting calculation.
+
+### OpenCL
 
 _**string device_type [default: AUTO]**_  
 ACCELERATOR := Dedicated OpenCL accelerators.  
