@@ -9,7 +9,9 @@ _**int d [default: 0]**_
 Set the number of past and future frame that the filter uses for de-noising the current frame. d=0 uses 1 frame, while d=1 uses 3 frames and so on. Usually, larger it the better the result of the de-noising. Temporal size = (2 * d + 1).
 
 _**int a [default: 2]**_  
-Set the radius of the search window. a=0 uses 1 pixel, while a=1 uses 9 pixels and son on. Usually, larger it the better the result of the de-noising. Spatial size = (2 * a + 1)^2. Total search window size = temporal size * spatial size.
+Set the radius of the search window. a=0 uses 1 pixel, while a=1 uses 9 pixels and son on. Usually, larger it the better the result of the de-noising. Spatial size = (2 * a + 1)^2. 
+
+Tip: total search window size = temporal size * spatial size.
 
 _**int s [default: 4]**_  
 Set the radius of the similarity neighborhood window. The impact on performance is low, therefore it depends on the nature of the noise. Similarity neighbourhood size = (2 * s + 1)^2.
