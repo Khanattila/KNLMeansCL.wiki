@@ -26,7 +26,7 @@ Use color distance instead of grey intensities. Normally KNLMeansCL processes on
 
 _**int wmode [default: 1]**_  
 0 := Cauchy weighting function has a very slow decay. It assigns larger weights to dissimilar blocks than the Leclerc robust function, which will eventually lead to over-smoothing.  
-1 := Leclerc weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means de-noising weighting function.  
+1 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means de-noising weighting function.  
 2 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).
         
 _**float wref [default: 1.0]**_  
