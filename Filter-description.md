@@ -37,11 +37,11 @@ Extra reference clip option to do weighting calculation.
 
 ### OpenCL
 
-_**string device_type [default: AUTO]**_  
-ACCELERATOR := Dedicated OpenCL accelerators.  
-CPU := An OpenCL device that is the host processor.  
-GPU := An OpenCL device that is a GPU.   
-AUTO := GPU -> ACCELERATOR -> CPU.  
+_**string device_type [default: "auto"]**_  
+"accelerator" := Dedicated OpenCL accelerators.  
+"cpu"         := An OpenCL device that is the host processor.  
+"gpu"         := An OpenCL device that is a GPU.   
+"auto"        := "accelerator" -> "gpu" -> "cpu".
 	      
 _**int device_id [default: 0]**_  
 The 'device_id'+1º device of type 'device_type' in the system. Example: [device_type = "GPU", device_id = 1] return the second GPU in the system.
