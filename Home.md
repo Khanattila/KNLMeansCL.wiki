@@ -10,3 +10,4 @@ operate in a local neighbourhood.
 * [Benchmark](/Khanattila/KNLMeansCL/wiki/Benchmark)
 * [License](/Khanattila/KNLMeansCL/blob/master/LICENSE)
 * [ChangeLog](/Khanattila/KNLMeansCL/blob/master/CHANGELOG)
+* [Support on the Doom9 forum](http://forum.doom9.org/showthread.php?t=171379)
