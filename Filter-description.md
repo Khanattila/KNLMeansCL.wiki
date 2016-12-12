@@ -28,7 +28,7 @@ Use color distance instead of grey intensities. Normally KNLMeansCL processes on
 ### Advanced
 _**int wmode [default: 0]**_  
 0 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means de-noising weighting function.  
-1 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).
+1 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).  
 2 := Modified Bisquare weighting function to be even more robust.
 
 ~~_**int wmode [default: 1]**_  
