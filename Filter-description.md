@@ -5,7 +5,7 @@
 _**clip clip**_  
 Video source.
 
-_**int d [default: 0]**_  
+_**int d [default: 1]**_  
 Set the number of past and future frame that the filter uses for de-noising the current frame. d=0 uses 1 frame, while d=1 uses 3 frames and so on. Usually, larger it the better the result of the de-noising. Temporal size = (2 * d + 1).
 
 _**int a [default: 2]**_  
@@ -18,6 +18,9 @@ Set the radius of the similarity neighborhood window. The impact on performance 
 	                      
 _**float h [default: 1.2]**_  
 Controls the strength of the filtering. Larger values will remove more noise.
+
+_**string channels [default: "auto"]**_ 
+Set the color channels to be denoised. Possible values are "YUV", "Y", "UV" or "YUV", depending on the source color format. By default, "Y" is denoised if color space is YUV, otherwise "RGB". 
 	                
 _**bool cmode [default: false]**_  
 Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.
