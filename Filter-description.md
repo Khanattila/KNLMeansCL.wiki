@@ -1,6 +1,10 @@
-## Parameters
+## Syntax
 
-### Basic
+KNLMeansCL(clip, int d, int a, int s, float h, string channels, int wmode, float wref, clip rclip, string device_type, int device_id, bool lsb_inout, bool info)
+
+knlm.KNLMeansCL(clip clip, int d, int a, int s, float h, string channels, int wmode, float wref, clip rclip, string device_type, int device_id, bool info)
+
+## Basic
 
 _**clip clip**_  
 Video source.
@@ -19,31 +23,31 @@ Set the radius of the similarity neighborhood window. The impact on performance 
 _**float h [default: 1.2]**_  
 Controls the strength of the filtering. Larger values will remove more noise.
 
+~~_**bool cmode [default: false]**_  
+Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.~~ 
+
 _**string channels [default: "auto"]**_  
 Set the color channels to be denoised. Possible values are "YUV", "Y", "UV" or "YUV", depending on the source color format. By default, "Y" is denoised if color space is YUV, otherwise "RGB". 
 	                
-~~_**bool cmode [default: false]**_  
-Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.~~ 
-	
-### Advanced
+## Advanced
+~~_**int wmode [default: 1]**_  
+0 := Cauchy weighting function has a very slow decay. It assigns larger weights to dissimilar blocks than the Leclerc robust function, which will eventually lead to over-smoothing.  
+1 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means de-noising weighting function.  
+2 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).~~
+
 _**int wmode [default: 0]**_  
 0 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means de-noising weighting function.  
 1 := Modified Bisquare weighting function to be less robust.
 2 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).  
 3 := Modified Bisquare weighting function to be even more robust.
-
-~~_**int wmode [default: 1]**_  
-0 := Cauchy weighting function has a very slow decay. It assigns larger weights to dissimilar blocks than the Leclerc robust function, which will eventually lead to over-smoothing.  
-1 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means de-noising weighting function.  
-2 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).~~
-        
+   
 _**float wref [default: 1.0]**_  
 Amount of original pixel to contribute to the filter output, relative to the weight of the most similar pixel found.
 
 _**clip rclip [default: not set]**_  
 Extra reference clip option to do weighting calculation.
 
-### OpenCL
+## OpenCL
 
 _**string device_type [default: "auto"]**_  
 "accelerator" := Dedicated OpenCL accelerators.  
@@ -53,6 +57,8 @@ _**string device_type [default: "auto"]**_
 	      
 _**int device_id [default: 0]**_  
 The 'device_id'+1º device of type 'device_type' in the system. Example: [device_type = "GPU", device_id = 1] return the second GPU in the system.
+
+## Miscellaneous
 
 _**bool lsb_inout [default: false]**_  
 AviSynth hack. Set 16-bit input and output clip.
