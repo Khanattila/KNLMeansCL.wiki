@@ -27,7 +27,7 @@ Controls the strength of the filtering. Larger values will remove more noise.
 Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.~~ 
 
 _**string channels [default: "auto"]**_  
-Set the color channels to be denoised. Possible values are "YUV", "Y", "UV" or "YUV", depending on the source color format. By default, "Y" is denoised if color space is YUV, otherwise "RGB". 
+Set the color channels to be denoised. Possible values are "YUV", "Y", "UV" or "RGB", depending on the source color format. By default, "Y" is denoised if color space is YUV, otherwise "RGB". 
 	                
 ## Advanced
 ~~_**int wmode [default: 1]**_  
