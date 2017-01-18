@@ -61,9 +61,7 @@ _**int device_id [default: 0]**_
 The 'device_id'+1º device of type 'device_type' in the system. Example: [device_type = "GPU", device_id = 1] return the second GPU in the system.
 
 _**int ocl_x, ocl_y, ocl_r [default: 0]**_  
-They should not be changed, unless you know what you are doing.
-ocl_x and olc_y are the local work group size of the separable convolution kernel. 
-olc_y is the number of processed pixel for work-item.
+They should not be changed, unless you know what you are doing. 'ocl_x' and 'olc_y' are the local work group size of the separable convolution kernel.'olc_r' is the number of processed pixel for work-item.
 
 
 ## Miscellaneous
