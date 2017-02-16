@@ -1,16 +1,23 @@
 | | channels | AviSynth | VapourSynth |
 | :--------------- | :---------------: | :---------------: | :---------------: |
+| Gray8 | Y | 25 fps | 24 fps |
+| Gray16 | Y | 22 fps | 21 fps |
+| GrayH | Y | - | 21 fps |
+| GrayS | Y | - | 18 fps |
 | YUV420P8 | Y | 25 fps  | 23 fps  |
-| YUV420P16  | Y | 22 fps  | 20 fps  |
-| YUV420P8 | UV | * fps  | * fps  |
-| YUV420P16  | UV | * fps  | * fps  |
-| YUV444P8  | YUV | 17 fps  | 15 fps  |
-| YUV444P10  | YUV | -  | 14 fps  |
+| YUV420P16  | Y | 22 fps  | 21 fps  |
+| YUV422P8 | UV | 33 fps  | 35 fps  |
+| YUV422P16  | UV | 29 fps  | 31 fps  |
+| YUV444P8  | YUV | 17 fps  | 16 fps  |
+| YUV444P10  | YUV | -  | 15 fps  |
 | YUV444P16  | YUV | 13 fps  | 12 fps  |
-| RGB24  | RGB | 19 fps  | 15 fps  |
-| RGB30  | RGB | -  | 14 fps  |
+| YUV444PH  | YUV | -  | 12 fps  |
+| YUV444PS  | YUV | -  | 9 fps  |
+| RGB24  | RGB | 19 fps  | 16 fps  |
+| RGB30  | RGB | -  | 15 fps  |
 | RGB48  | RGB | -  | 12 fps  |
-
+| RGBH  | RGB | -  | 12 fps  |
+| RGBS  | RGB | -  | 9 fps  |
 
 1920x1080, KNLMeansCL(d=1, a=2, s=4, device_type="GPU"), version 1.0.0.
 
