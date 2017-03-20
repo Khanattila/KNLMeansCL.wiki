@@ -44,6 +44,6 @@
 ***
 
 
-1920x1080, KNLMeansCL(d=1, a=2, s=4, device_type="GPU"), version 1.0.1.
+1920x1080, KNLMeansCL(d=1, a=2, s=4, device_type="GPU"), version 1.0.2.
 
 Tested with the following configuration: Intel Core i5 4690 (3.9GHz), 8GB DDR3-1600 MHz, AMD Radeon RX 480, Windows 10 64bit.
