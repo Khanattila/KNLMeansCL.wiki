@@ -10,17 +10,17 @@
 | precision | channels | AviSynth | VapourSynth |
 |-----------|:--------:|---------:|------------:|
 | int8      |    Y     |   25 fps |      23 fps |
-| int8      |    UV    |   00 fps |      00 fps |
-| int16     |    Y     |   22 fps |      21 fps |
-| int16     |    UV    |   00 fps |      00 fps |
+| int8      |    UV    |   67 fps |      58 fps |
+| int16     |    Y     |   22 fps |      20 fps |
+| int16     |    UV    |   52 fps |      52 fps |
 
 ### YUV 4:2:2
 | precision | channels | AviSynth | VapourSynth |
 |-----------|:--------:|---------:|------------:|
 | int8      |    Y     |   25 fps |      23 fps |
-| int8      |    UV    |   33 fps |      36 fps |
-| int16     |    Y     |   22 fps |      21 fps |
-| int16     |    UV    |   29 fps |      33 fps |
+| int8      |    UV    |   33 fps |      32 fps |
+| int16     |    Y     |   22 fps |      20 fps |
+| int16     |    UV    |   29 fps |      29 fps |
 
 ### YUV 4:4:4
 | precision | channels | AviSynth | VapourSynth |
