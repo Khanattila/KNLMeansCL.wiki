@@ -17,9 +17,9 @@
 ### YUV 4:2:2
 | precision | channels | AviSynth | VapourSynth |
 |-----------|:--------:|---------:|------------:|
-| int8      |    Y     |   00 fps |      00 fps |
+| int8      |    Y     |   25 fps |      23 fps |
 | int8      |    UV    |   33 fps |      36 fps |
-| int16     |    Y     |   00 fps |      00 fps |
+| int16     |    Y     |   22 fps |      21 fps |
 | int16     |    UV    |   29 fps |      33 fps |
 
 ### YUV 4:4:4
