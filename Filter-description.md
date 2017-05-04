@@ -67,7 +67,7 @@ They should not be changed, unless you know what you are doing. 'ocl_x' and 'olc
 ## Miscellaneous
 
 ~~_**bool lsb_inout [default: false]**_~~ 
-~~_**bool stacked [default: false]**_~~  
+_**bool stacked [default: false]**_
 AviSynth hack. Set 16-bit input and output clip.
 
 _**bool info [default: false]**_  
