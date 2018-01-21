@@ -15,32 +15,32 @@ _**int d [default: 1]**_
 Set the number of past and future frame that the filter uses for denoising the current frame. d=0 uses 1 frame, while d=1 uses 3 frames and so on. Usually, larger it the better the result of the denoising. Temporal size = (2 * d + 1).
 
 _**int a [default: 2]**_  
-Set the radius of the search window. a=0 uses 1 pixel, while a=1 uses 9 pixels and son on. Usually, larger it the better the result of the denoising. Spatial size = (2 * a + 1)^2. 
+Set the radius of the search window. a=0 uses 1 pixel, while a=1 uses 9 pixels and so on. Usually, larger it the better the result of the denoising. Spatial size = (2 * a + 1)^2. 
 
 Tip: total search window size = temporal size * spatial size.
 
 _**int s [default: 4]**_  
-Set the radius of the similarity neighborhood window. The impact on performance is low, therefore it depends on the nature of the noise. Similarity neighborhood size = (2 * s + 1)^2.
+Set the radius of the similarity neighbourhood window. The impact on performance is low, therefore it depends on the nature of the noise. Similarity neighborhood size = (2 * s + 1)^2.
 	                      
 _**float h [default: 1.2]**_  
 Controls the strength of the filtering. Larger values will remove more noise.
 
 ~~_**bool cmode [default: false]**_  
-Use color distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If color space is RGB, cmode is always true.~~ 
+Use colour distance instead of grey intensities. Normally KNLMeansCL processes only Luma and copy Chroma if present. If cmode is true KNLMeansCL processes Luma and Chroma together. If colour space is RGB, cmode is always true.~~ 
 
 _**string channels [default: "auto"]**_  
-Set the color channels to be denoised. Possible values are "YUV", "Y", "UV" or "RGB", depending on the source color format. By default, "Y" is denoised if color space is YUV, otherwise "RGB". 
+Set the colour channels to be denoised. Possible values are "YUV", "Y", "UV" or "RGB", depending on the source colour format. By default, "Y" is denoised if colour space is YUV, otherwise "RGB". 
 	                
 ## Advanced
 ~~_**int wmode [default: 1]**_  
 0 := Cauchy weighting function has a very slow decay. It assigns larger weights to dissimilar blocks than the Leclerc robust function, which will eventually lead to over-smoothing.  
 1 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means denoising weighting function.  
-2 := Bisquare weighting function use a soft threshold to compare neighborhoods (the weight is 0 as soon as a given threshold is exceeded).~~
+2 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).~~
 
 _**int wmode [default: 0]**_  
 0 := Welsch weighting function has a faster decay, but still assigns positive weights to dissimilar blocks. Original Non-local means denoising weighting function.  
 1 := Modified Bisquare weighting function to be less robust.  
-2 := Bisquare weighting function use a soft threshold to compare neighborhoods (the weight is 0 as soon as a given threshold is exceeded).  
+2 := Bisquare weighting function use a soft threshold to compare neighbourhoods (the weight is 0 as soon as a given threshold is exceeded).  
 3 := Modified Bisquare weighting function to be even more robust.
    
 _**float wref [default: 1.0]**_  
@@ -71,4 +71,4 @@ _**bool stacked [default: false]**_
 AviSynth hack. Set 16-bit input and output clip.
 
 _**bool info [default: false]**_  
-Display info on screen. It requires YUV color space.          
+Display info on the screen. It requires YUV colour space.          
