@@ -9,7 +9,7 @@ knlm.KNLMeansCL(clip clip, int d, int a, int s, float h, string channels, int wm
 ## Basic
 
 _**clip clip**_  
-Video source.
+Video source. 8192x8192 is the highest resolution supported.
 
 _**int d [default: 1]**_  
 Set the number of past and future frame that the filter uses for denoising the current frame. d=0 uses 1 frame, while d=1 uses 3 frames and so on. Usually, larger it the better the result of the denoising. Temporal size = (2 * d + 1).
