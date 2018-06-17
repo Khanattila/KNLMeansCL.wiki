@@ -1,8 +1,8 @@
 **KNLMeansCL** requires a compatible CPU or GPU (see list above) and the [Visual C++ Redistributable Package for Visual Studio 2015](http://www.microsoft.com/en-us/download/details.aspx?id=48145).
 
 **Compatible CPU**
-- AMD 15h (Bulldozer) Family CPU/APU (at least [AMD APP SDK v2.6](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk)).
-- Intel 1st (Nehalem) Core CPU (at least [OpenCL Runtime 13.1](http://software.intel.com/en-us/articles/opencl-drivers)).
+- AMD 15h (Bulldozer) Family CPU/APU or greater (at least [AMD APP SDK v2.6](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk)).
+- Intel 1st (Nehalem) Core CPU or greater (at least [OpenCL Runtime 13.1](http://software.intel.com/en-us/articles/opencl-drivers)).
 
 **Compatible GPU**
 - AMD HD 5800 Series GPU or greater (at least [Catalyst 11.12](http://support.amd.com)).
